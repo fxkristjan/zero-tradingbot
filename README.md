@@ -40,6 +40,22 @@ This is a **fully autonomous trading bot** that uses artificial intelligence to 
 - **Macro Awareness**: Integrates VIX, Oil, Bitcoin, Dollar Index, and economic events
 - **Self-Learning**: Improves through millions of simulated trades, not manual programming
 
+
+
+## 🎯 Mis see on?
+
+See on täisautonoomne kauplemisbot, mis kasutab tehisintellekti, et kaubelda forexi turul kullaga (XAUUSD). Erinevalt traditsioonilistest botidest, mis järgivad jäiku reegleid, õpib see süsteem ajaloolistest andmetest, kasutades sügavat tugevdusõpet (Deep Reinforcement Learning, DRL) – sama tehnoloogiat, mille taga on AlphaGo ja ChatGPT.
+Miks kuld (XAUUSD)?
+Kõrge likviidsus (tehingutesse on lihtne siseneda ja neist väljuda)
+Tugevad trendid ja mustrid
+Kauplemine saadaval 24/5
+Madalam korrelatsioon aktsiatega (parem hajutamine)
+Mis teeb selle erinevaks?
+140+ turuomadust: enamik bote kasutab 5–10 indikaatorit. Siin kasutatakse 140+ andmepunkti mitmest allikast.
+Mitme ajaraami analüüs: M5, M15, H1, H4 ja D1 graafikuid analüüsitakse samaaegselt.
+Makrotasandi teadlikkus: integreeritud on VIX, nafta, Bitcoin, dollariindeks ja majandussündmused.
+Iseõppiv süsteem: paraneb miljonite simuleeritud tehingute kaudu, mitte käsitsi programmeerimise abil.
+
 ---
 
 ## 🚀 Key Features
