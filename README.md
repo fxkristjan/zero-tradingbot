@@ -2,7 +2,7 @@
 
 > An advanced AI-powered trading system using Deep Reinforcement Learning to trade gold (XAUUSD) autonomously. Built with 140+ market features, multi-timeframe analysis, and state-of-the-art RL algorithms.
 
-> TÃ¤iustatud tehisintellektil pÃµhinev kauplemissÃ¼steem, mis kasutab sÃ¼gavat tugevdusÃµpet, et kaubelda kullaga (XAUUSD) autonoomselt. Ehitatud 140+ turuomaduse, mitme ajaraami analÃ¼Ã¼si ja tipptasemel RL-algoritmide peale.
+> Täiustatud tehisintellektil põhinev kauplemissüsteem, mis kasutab sügavat tugevduspet, et kaubelda kullaga (XAUUSD) autonoomselt. Ehitatud 140+ turuomaduse, mitme ajaraami analÃ¼Ã¼si ja tipptasemel RL-algoritmide peale.
 
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
