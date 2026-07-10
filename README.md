@@ -2,6 +2,8 @@
 
 > An advanced AI-powered trading system using Deep Reinforcement Learning to trade gold (XAUUSD) autonomously. Built with 140+ market features, multi-timeframe analysis, and state-of-the-art RL algorithms.
 
+> Täiustatud tehisintellektil põhinev kauplemissüsteem, mis kasutab sügavat tugevduspet, et kaubelda kullaga (XAUUSD) autonoomselt. Ehitatud 140+ turuomaduse, mitme ajaraami analÃ¼Ã¼si ja tipptasemel RL-algoritmide peale.
+
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -39,6 +41,24 @@ This is a **fully autonomous trading bot** that uses artificial intelligence to 
 - **Multi-Timeframe Analysis**: Analyzes M5, M15, H1, H4, and D1 charts simultaneously
 - **Macro Awareness**: Integrates VIX, Oil, Bitcoin, Dollar Index, and economic events
 - **Self-Learning**: Improves through millions of simulated trades, not manual programming
+
+---
+
+## ðŸŽ¯ Mis see on?
+
+See on **tÃ¤isautonoomne kauplemisbot**, mis kasutab tehisintellekti, et kaubelda forexi turul kullaga (XAUUSD). Erinevalt traditsioonilistest botidest, mis jÃ¤rgivad jÃ¤iku reegleid, **Ãµpib see sÃ¼steem ajaloolistest andmetest**, kasutades sÃ¼gavat tugevdusÃµpet (Deep Reinforcement Learning, DRL) â€“ sama tehnoloogiat, mille taga on AlphaGo ja ChatGPT.
+
+### Miks kuld (XAUUSD)?
+- KÃµrge likviidsus (tehingutesse on lihtne siseneda ja neist vÃ¤ljuda)
+- Tugevad trendid ja mustrid
+- Kauplemine saadaval 24/5
+- Madalam korrelatsioon aktsiatega (parem hajutamine)
+
+### Mis teeb selle erinevaks?
+- **140+ turuomadust**: enamik bote kasutab 5â€“10 indikaatorit. Siin kasutatakse 140+ andmepunkti mitmest allikast.
+- **Mitme ajaraami analÃ¼Ã¼s**: M5, M15, H1, H4 ja D1 graafikuid analÃ¼Ã¼sitakse samaaegselt.
+- **Makrotasandi teadlikkus**: integreeritud on VIX, nafta, Bitcoin, dollariindeks ja majandussÃ¼ndmused.
+- **IseÃµppiv sÃ¼steem**: paraneb miljonite simuleeritud tehingute kaudu, mitte kÃ¤sitsi programmeerimise abil.
 
 ---
 
